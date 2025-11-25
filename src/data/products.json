@@ -1,0 +1,4 @@
+[
+    {"id":1,"name":"Camiseta","description":"Camiseta algodón","price":1500,"stock":20},
+    {"id":2,"name":"Jeans","description":"Pantalón azul","price":3500,"stock":15}
+]
